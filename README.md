@@ -9,6 +9,7 @@ Scikit-learn | Streamlit | Matplotlib | Joblib
 ## Dataset
 Volve Field Dataset — Equinor (North Sea)
 419,747 rows | 9 drilling parameters | 525 hours
+https://www.kaggle.com/datasets/imranulhaquenoor/volve-dataset-well-f-9-a
 
 ## Results
 WARNING Recall:   99.8%
